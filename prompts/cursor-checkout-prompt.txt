@@ -1,0 +1,1 @@
+Write a Playwright test for the checkout flow. The user adds a product to the cart, fills in shipping address and payment details, submits, and lands on the order confirmation page.
